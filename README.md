@@ -70,7 +70,7 @@ gmo PSUtil | explorer
  If somebody else finds it helpful: Good. I share it because I hope it might be useful to others.
  That said, all changes here reflect how I use the console.
  If something bugs you about it, feel free to raise an issue and discuss it.
- If I can accomodate it without compromising my own use-case, I may well do so, but there's no guarantee of it.
+ If I can accommodate it without compromising my own use-case, I may well do so, but there's no guarantee of it.
  
  ## Configuration Notice
 
